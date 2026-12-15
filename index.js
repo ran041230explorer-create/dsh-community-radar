@@ -221,6 +221,8 @@ export function apply(ctx, config = {}) {
       angle: { type: 'string', description: 'One-line positioning. Defaults to a category guess from the repo name.' },
       scenario: { type: 'string', description: 'One concrete use case. Leave empty to get a fill-in placeholder.' },
       numbers: { type: 'string', description: 'One verifiable number or before/after, if the author gave one.' },
+      role: { type: 'string', enum: ['curator', 'author'], description: 'curator (default) writes "community roundup, not an official review"; author writes the non-official-project disclaimer.' },
+      ref: { type: 'string', description: 'Optional commit/tag to pin in the github: install command.' },
       format: { type: 'string', enum: ['post', 'digest'], description: '"post" for a discussion post draft, "digest" for a weekly entry. Default post.' },
       outDir: { type: 'string', description: 'Where to write the draft markdown.' },
     },
@@ -232,7 +234,7 @@ export function apply(ctx, config = {}) {
       const verdict = gate(check)
       const draft = (args.format ?? 'post') === 'digest'
         ? { title: `${check.repo.split('/')[1]} 周报条目`, body: renderDigestEntry({ check, angle: args.angle }), checklist: [] }
-        : renderPostDraft({ check, angle: args.angle, scenario: args.scenario, numbers: args.numbers })
+        : renderPostDraft({ check, angle: args.angle, scenario: args.scenario, numbers: args.numbers, role: args.role ?? 'curator', ref: args.ref ?? '' })
 
       const draftPath = resolve(outDir, `post_${check.repo.split('/')[1]}.md`)
       ensureDir(draftPath)

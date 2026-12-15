@@ -10,7 +10,10 @@
 
 **怎么装：**
 ```shell
-dsh plugin --profile web add dsh-market/dsh-market
+# 从 GitHub 安装（本包为纯 ESM，无构建步骤；生产环境建议把 #main 换成具体 commit）
+dsh plugin --profile web add github:dsh-market/dsh-market
+# 已发布到 npm 时也可以：
+dsh plugin --profile web add dshmarket
 ```
 
 **值得注意：** 【待补：一个可验证的数字或前后对比，没有就写"尚未实测"】
@@ -30,6 +33,7 @@ dsh plugin --profile web add dsh-market/dsh-market
 
 - 标题长度合规
 - 标题用了 DSH｜项目｜一句话 格式
-- 正文首行有非官方声明
+- 正文首行有"社区整理、非官方评价"声明
 - 正文含安装命令
+- 安装命令走 github: 源，不假设 npm 发布
 - 核验字段与核验日期已附

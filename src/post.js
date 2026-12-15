@@ -64,14 +64,24 @@ function factsBlock(c) {
  * @param {string} [input.numbers] before/after numbers, if any
  * @param {string} [input.curator] who is recommending (role, not personal handle)
  */
-export function renderPostDraft({ check: c, angle, scenario, numbers, curator = '社区运营整理' }) {
+export function renderPostDraft({ check: c, angle, scenario, numbers, curator = '社区运营整理', role = 'curator', ref = '' }) {
   const name = c.repo.split('/')[1]
   const one = oneLiner(c, angle)
   const title = truncateTitle(`DSH｜${name}｜${one}`)
   const scenarioText = clean(scenario) || '【待补：一个具体场景，例如"我用它把 40 个仓库的 PR 状态同步到看板"】'
   const numbersText = clean(numbers) || '【待补：一个可验证的数字或前后对比，没有就写"尚未实测"】'
+  const disclaimer = role === 'author'
+    ? '> 非官方项目，由社区成员独立开发和维护。'
+    : '> 社区整理，非官方评价。以下信息来自公开仓库与核验记录，核验日期见文末。'
+  const npmName = c.packageJson?.name ?? ''
+  const fromGit = `github:${c.repo}${ref ? `#${ref}` : ''}`
+  const installLines = [
+    '# 从 GitHub 安装（本包为纯 ESM，无构建步骤；生产环境建议把 #main 换成具体 commit）',
+    `dsh plugin --profile web add ${fromGit}`,
+    ...(npmName && npmName !== c.repo ? [`# 已发布到 npm 时也可以：`, `dsh plugin --profile web add ${npmName}`] : []),
+  ]
   const body = [
-    `> 社区整理，非官方评价。以下信息来自公开仓库与核验记录，核验日期见文末。`,
+    disclaimer,
     '',
     `**项目地址：** ${c.url ?? `https://github.com/${c.repo}`}`,
     '',
@@ -81,7 +91,7 @@ export function renderPostDraft({ check: c, angle, scenario, numbers, curator = 
     '',
     `**怎么装：**`,
     '```shell',
-    `dsh plugin --profile web add ${c.repo}`,
+    ...installLines,
     '```',
     '',
     `**值得注意：** ${numbersText}`,
@@ -99,8 +109,9 @@ export function renderPostDraft({ check: c, angle, scenario, numbers, curator = 
     checklist: [
       title.length <= 60 ? '标题长度合规' : `标题 ${title.length} 字符，超过 60 会被截断`,
       /^DSH｜/.test(title) ? '标题用了 DSH｜项目｜一句话 格式' : '标题未用推荐格式',
-      '正文首行有非官方声明',
+      role === 'author' ? '正文首行有非官方项目声明' : '正文首行有"社区整理、非官方评价"声明',
       /dsh plugin (--profile \S+ )?add/.test(body) ? '正文含安装命令' : '正文缺安装命令',
+      /github:\S+/.test(body) ? '安装命令走 github: 源，不假设 npm 发布' : '安装命令形式待确认',
       '核验字段与核验日期已附',
     ],
   }
