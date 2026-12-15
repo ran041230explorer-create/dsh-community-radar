@@ -1,0 +1,9 @@
+- insert:
+    - id: community-radar
+      name: dsh-community-radar
+      config:
+        outDir: .dsh-radar
+        category: show-your-plugins
+        maxPages: 40
+        includeTopic: true
+        shortlistSize: 30

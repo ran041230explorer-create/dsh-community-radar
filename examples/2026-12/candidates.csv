@@ -1,0 +1,45 @@
+source,ref,project,url,stars,license,hasInstallCmd,integration,score,community
+discussions,#11698,cocofhu/dsh-aio-agent,https://github.com/deepseek-ai/deepseek-harness/discussions/11698,10,MIT,true,bundle+install,81.7,▲8 💬9
+discussions,#10615,OrderG-X/dsh-design-studio,https://github.com/deepseek-ai/deepseek-harness/discussions/10615,324,MIT,false,bundle,73.6,▲4 💬21
+discussions,#8411,wanghongjian0119/deepseek-harness-desktop,https://github.com/deepseek-ai/deepseek-harness/discussions/8411,4,MIT,false,unclear,20.2,▲6 💬4
+discussions,#9229,LazyAGI/LazyMind,https://github.com/deepseek-ai/deepseek-harness/discussions/9229,1102,Apache-2.0,false,unclear,55,▲3 💬12
+discussions,#8907,pavel-logachev/dsh-mobile,https://github.com/deepseek-ai/deepseek-harness/discussions/8907,24,GPL-3.0,false,unclear,45.4,▲6 💬3
+discussions,#14530,miuiadmin/dsh-berrycode,https://github.com/deepseek-ai/deepseek-harness/discussions/14530,3,MIT,true,install-only,59.5,▲2 💬30
+discussions,#11251,Big-Dao/dsh-plugin-wsl-env,https://github.com/deepseek-ai/deepseek-harness/discussions/11251,20,MIT,false,bundle,64.8,▲2 💬17
+discussions,#8644,Big-Dao/dsh-plugin-wsl-env,https://github.com/deepseek-ai/deepseek-harness/discussions/8644,20,MIT,true,bundle,64.8,▲3 💬7
+discussions,#9083,(正文未给仓库),https://github.com/deepseek-ai/deepseek-harness/discussions/9083,0,,false,,0,▲3 💬7
+discussions,#8669,liwei9745/dsh-genbox-plugin,https://github.com/deepseek-ai/deepseek-harness/discussions/8669,0,MIT,true,bundle+install,68,▲2 💬12
+discussions,#11821,(正文未给仓库),https://github.com/deepseek-ai/deepseek-harness/discussions/11821,0,,false,,0,▲3 💬6
+discussions,#14651,shkzhang/dsh-together,https://github.com/deepseek-ai/deepseek-harness/discussions/14651,11,MIT,true,bundle+install,88,▲4 💬3
+discussions,#7740,zhang-guo-wen/dsh-mcp-manager,https://github.com/deepseek-ai/deepseek-harness/discussions/7740,6,Apache-2.0,true,bundle+install,79.3,▲3 💬5
+discussions,#9224,jerryxff26-alt/dsh-delivery-board,https://github.com/deepseek-ai/deepseek-harness/discussions/9224,4,MIT,true,unclear,34.2,▲3 💬5
+discussions,#10880,CCCAUCHY/Plastic-Memories,https://github.com/deepseek-ai/deepseek-harness/discussions/10880,2,MIT,false,bundle+install,65.5,▲3 💬5
+discussions,#12604,luoyukun3-oss/dsh-memory-bank,https://github.com/deepseek-ai/deepseek-harness/discussions/12604,3,MIT,false,unclear,25.5,▲3 💬5
+discussions,#8851,zerofancy/dsh-startup-skip,https://github.com/deepseek-ai/deepseek-harness/discussions/8851,0,MIT,false,bundle+install,68,▲6 💬1
+discussions,#7574,hongxin/dsh-tvision,https://github.com/deepseek-ai/deepseek-harness/discussions/7574,7,MIT,true,bundle+install,86.7,▲2 💬8
+discussions,#9169,(正文未给仓库),https://github.com/deepseek-ai/deepseek-harness/discussions/9169,0,,true,,0,▲2 💬8
+discussions,#12063,polang233/dsh-plugin-index,https://github.com/deepseek-ai/deepseek-harness/discussions/12063,431,GPL-3.0,true,install-only,89.5,▲3 💬4
+discussions,#10751,robert-krzeminski/deepseek-harness-session-remover,https://github.com/deepseek-ai/deepseek-harness/discussions/10751,1,MIT,true,unclear,23.2,▲2 💬7
+discussions,#8824,Astemiir/dsh-client-locale-ru,https://github.com/deepseek-ai/deepseek-harness/discussions/8824,2,,true,bundle+install,47.5,▲4 💬2
+discussions,#14010,SamuelChung2010/DSHift,https://github.com/deepseek-ai/deepseek-harness/discussions/14010,9,MIT,true,bundle+install,87.4,▲5 💬1
+discussions,#8004,jackxu925/dsh-pwa,https://github.com/deepseek-ai/deepseek-harness/discussions/8004,5,MIT,false,bundle,50.8,▲3 💬3
+topic,话题页,kingcharleslzy-ai/dsh-purge,https://github.com/kingcharleslzy-ai/dsh-purge,18125,MIT,true,bundle+install,90,无讨论帖
+topic,话题页,Ebony-Vinyl/dsh-our-free-model,https://github.com/Ebony-Vinyl/dsh-our-free-model,98362,,true,bundle+install,85,无讨论帖
+topic,话题页,nexu-io/openmotion,https://github.com/nexu-io/openmotion,19910,Apache-2.0,false,unclear,55,无讨论帖
+topic,话题页,walkinglabs/learn-harness-engineering,https://github.com/walkinglabs/learn-harness-engineering,27187,MIT,false,unclear,49,无讨论帖
+topic,话题页,esengine/DeepSeek-Reasonix,https://github.com/esengine/DeepSeek-Reasonix,35961,MIT,false,unclear,29,无讨论帖
+topic,话题页,dsh-market/dsh-market,https://github.com/dsh-market/dsh-market,14744,MIT,true,bundle+install,100,无讨论帖
+topic,话题页,elysia395/dsh-wallpaper-engine,https://github.com/elysia395/dsh-wallpaper-engine,9684,MIT,true,bundle+install,100,无讨论帖
+topic,话题页,MemTensor/MemOS,https://github.com/MemTensor/MemOS,12641,Apache-2.0,true,install-only,80,无讨论帖
+topic,话题页,MeteorNOX/DeepSeek-Balance-Whale-Widget,https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget,7635,MIT,true,bundle+install,78,无讨论帖
+topic,话题页,Fei-Craft/DS-Bot,https://github.com/Fei-Craft/DS-Bot,10470,Apache-2.0,false,unclear,55,无讨论帖
+topic,话题页,omdsh-dev/DSH-better-sidebar,https://github.com/omdsh-dev/DSH-better-sidebar,5488,MIT,true,bundle+install,100,无讨论帖
+topic,话题页,yjh051108/dsh-routing-suite,https://github.com/yjh051108/dsh-routing-suite,6993,MIT,true,bundle+install,83,无讨论帖
+topic,话题页,PC2005-cloud/dsh-pet,https://github.com/PC2005-cloud/dsh-pet,7226,MIT,true,install-only,80,无讨论帖
+topic,话题页,mmparko/dsh-purge,https://github.com/mmparko/dsh-purge,7069,MIT,true,bundle+install,78,无讨论帖
+topic,话题页,Devin-AXIS/iPolloWork,https://github.com/Devin-AXIS/iPolloWork,7620,,false,unclear,40,无讨论帖
+topic,话题页,liguobao/ds-harness-remote,https://github.com/liguobao/ds-harness-remote,4644,,true,bundle+install,45,无讨论帖
+topic,话题页,liustack/modlens,https://github.com/liustack/modlens,5177,,true,bundle+install,35,无讨论帖
+topic,话题页,crafter-station/petdex,https://github.com/crafter-station/petdex,4420,,false,unclear,0,无讨论帖
+topic,话题页,Ebony-Vinyl/EAC-Desktop,https://github.com/Ebony-Vinyl/EAC-Desktop,4086,,false,unclear,0,无讨论帖
+topic,话题页,whiteguo233/OpenBiliClaw,https://github.com/whiteguo233/OpenBiliClaw,3929,,false,unclear,0,无讨论帖
